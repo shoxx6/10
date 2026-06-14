@@ -1,0 +1,17 @@
+@import './base.css';
+
+html {
+  min-width: 320px;
+}
+
+body {
+  min-width: 320px;
+}
+
+#app {
+  min-height: 100vh;
+}
+
+a {
+  color: inherit;
+}

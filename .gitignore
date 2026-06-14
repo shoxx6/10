@@ -1,0 +1,49 @@
+# Python / Django
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+.env
+.venv/
+venv/
+my_backend/venv/
+db.sqlite3
+api/fixtures/
+api/models copy.py
+my_backend/media/
+
+# Node / Vue
+node_modules/
+/package.json
+/package-lock.json
+my_GYM/node_modules/
+my_GYM/dist/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Local editor / browser state
+.vscode/
+.idea/
+.chrome-codex-plans/
+.codex-chrome/
+
+# Runtime logs
+*.log
+backend_server*.log
+frontend_server*.log
+
+# Generated reports and presentation workspaces
+README.md
+my_GYM/README.md
+scripts/
+outputs/
+final_report_render/
+rendered_font_check/
+report_assets/
+report_extract/
+report_render_check/
+report_render_check_cn/
+*.docx
+*.pptx
+*.pdf
